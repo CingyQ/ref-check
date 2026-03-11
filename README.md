@@ -75,17 +75,21 @@ Verify the authenticity, accuracy, and formatting of your references — powered
 
 ### Claude Code
 
-Install as a global skill (available in all projects):
+**Global install** (available in all projects):
 
 ```bash
-claude skill install --global CingyQ/ref-check
+git clone https://github.com/CingyQ/ref-check.git
+cp -r ref-check/ref-check ~/.claude/skills/ref-check
 ```
 
-Or install for the current project only:
+**Project-level install** (only for the current project):
 
 ```bash
-claude skill install CingyQ/ref-check
+git clone https://github.com/CingyQ/ref-check.git
+cp -r ref-check/ref-check .claude/skills/ref-check
 ```
+
+After copying, restart Claude Code or start a new session for the skill to be detected.
 
 ### Codex (OpenAI)
 
@@ -275,17 +279,21 @@ Issues and pull requests are welcome. If you find a reference type that isn't ha
 
 ### Claude Code
 
-全局安装（所有项目可用）：
+**全局安装**（所有项目可用）：
 
 ```bash
-claude skill install --global CingyQ/ref-check
+git clone https://github.com/CingyQ/ref-check.git
+cp -r ref-check/ref-check ~/.claude/skills/ref-check
 ```
 
-仅当前项目安装：
+**项目级安装**（仅当前项目可用）：
 
 ```bash
-claude skill install CingyQ/ref-check
+git clone https://github.com/CingyQ/ref-check.git
+cp -r ref-check/ref-check .claude/skills/ref-check
 ```
+
+复制完成后，重启 Claude Code 或开启新会话即可识别该技能。
 
 ### Codex (OpenAI)
 
